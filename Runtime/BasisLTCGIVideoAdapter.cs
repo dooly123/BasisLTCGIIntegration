@@ -324,6 +324,7 @@ namespace Basis.Integration.LTCGI
                 }
                 rt.GenerateMips();
             }
+            Basis.Scripts.Common.BasisProtectedTextures.Follow(from, rt);
             blittedRects = SourceRects != null ? (Rect[])SourceRects.Clone() : null;
             blittedColumns = Columns;
         }
